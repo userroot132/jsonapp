@@ -2,7 +2,7 @@
   "dialog_enable": true,
   "online_enable": true,
 
-  "title": "Premium Login",
+  "title": "Password Akun",
   "descriptions": [
     "Welcome to Premium Access.",
     "Enter your password to continue.",
@@ -16,7 +16,7 @@
 
   "device_section": [
     {
-      "device_id": "502c415f2f40b1f1",
+      "device_id": "sasa",
       "password": "admin",
       "expire_date": "2026-12-31"
     },
